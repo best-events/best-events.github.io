@@ -157,6 +157,11 @@ footer{border-top:1px solid var(--line);padding:56px 0 28px}
 .views{margin-top:36px;margin-bottom:0}
 .views b{display:block;font-size:clamp(44px,9vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .views span{display:block;margin-top:8px;color:var(--mute)}
+.views b.odo{display:flex;height:1em;overflow:hidden}
+.odo i{display:block;height:1em;width:.64em;overflow:hidden;font-style:normal;text-align:center}
+.odo i i{height:auto;overflow:visible;white-space:pre;line-height:1;will-change:transform}
+.odo s{text-decoration:none;width:.26em;text-align:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .vids{display:flex;gap:14px;margin-top:24px}
 .vid{width:280px;text-decoration:none;flex:none}
 .vid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#f3f3f5;transition:transform .5s var(--ease)}

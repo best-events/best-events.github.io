@@ -103,6 +103,26 @@ h2{font-size:clamp(38px,6vw,72px);font-weight:800;letter-spacing:-.04em;line-hei
 code{font:500 .9em ui-monospace,SFMono-Regular,Consolas,monospace;background:#f3f3f5;padding:2px 6px;border-radius:5px}
 pre{background:var(--ink);color:#e8e8ec;padding:18px 20px;border-radius:12px;overflow:auto;font:14px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace}
 
+/* about */
+.work .more{margin:20px 0 0;font-size:20px;max-width:52ch}
+.more a{color:#fff;font-weight:600;text-underline-offset:4px;white-space:nowrap}
+.intro{padding-bottom:0}
+.intro h1{margin-top:0;max-width:12ch;margin-inline:auto}
+.intro .tag{max-width:40ch;margin:24px auto 0}
+.page.tight{padding:clamp(48px,7vw,96px) 0}
+.problems{list-style:none;margin:0;padding:0;max-width:760px;margin-inline:auto}
+.problems li{padding:22px 0;border-bottom:1px solid var(--line);font-size:20px;color:var(--mute)}
+.problems b{color:var(--ink);font-weight:600}
+.ask{margin:clamp(48px,7vw,88px) 0 0;text-align:center;font-size:clamp(34px,5.5vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1;text-wrap:balance;color:var(--ink)}
+.rows{margin:44px 0 0;border-top:1px solid var(--line)}
+.rows>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows dt{font-size:clamp(21px,2.4vw,28px);font-weight:600;letter-spacing:-.02em}
+.rows dd{margin:0;color:var(--mute);font-size:18px}
+.dark .rows,.dark .rows>div{border-color:var(--line-d)}
+.dark .rows dd{color:var(--mute-d)}
+.dark .lede{color:var(--mute-d)}
+.team{margin:48px 0 0;max-width:44ch;font-size:clamp(20px,2.4vw,26px);line-height:1.45;text-wrap:pretty}
+
 /* pricing */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
 .plan{border:1px solid var(--line);border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:22px}
@@ -153,7 +173,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 28px}
 
 @media (max-width:760px){
   .bar .wrap{gap:16px}
-  .bar nav{gap:16px;font-size:14px}
+  .bar nav{font-size:15px}
+  .brand{font-size:0;gap:0}
+  .bar nav{gap:18px}
+  .rows>div{grid-template-columns:1fr}
   .bar .btn{display:none}
   .frame{aspect-ratio:4/3}
   .ctrl{padding:36px 12px 12px;gap:8px}

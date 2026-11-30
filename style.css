@@ -148,8 +148,16 @@ pre{background:var(--ink);color:#e8e8ec;padding:18px 20px;border-radius:12px;ove
 .contact-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 
 /* footer: creators and their videos */
-.creators{border-top:1px solid var(--line);padding:56px 0 8px}
-footer{border-top:1px solid var(--line);padding:40px 0 28px}
+.creators{border-top:1px solid var(--line);padding:56px 0 48px}
+footer{border-top:1px solid var(--line);padding:16px 0 18px;font-size:13px;color:var(--mute)}
+.foot-row{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap}
+.foot-row>a{text-decoration:none}
+.foot-row>a:hover{color:var(--ink)}
+.socials{display:flex;gap:4px;margin-left:auto}
+.socials a{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;transition:color .2s,background .2s}
+.socials a:hover{color:var(--ink);background:#f3f3f5}
+.socials svg{width:16px;height:16px}
+.disclaimer{margin-top:6px;margin-bottom:0;font-size:11px;line-height:1.5}
 .reel-head{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .reel-head h4{margin:0;font-size:15px;font-weight:600;color:var(--mute)}
 .yt{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none}
@@ -169,17 +177,7 @@ footer{border-top:1px solid var(--line);padding:40px 0 28px}
 .vid:hover img{transform:translateY(-2px)}
 .vid b{display:block;margin-top:10px;font-size:14px;font-weight:600;line-height:1.3}
 .vid span{font-size:13px;color:var(--mute)}
-.socials{display:flex;gap:28px 72px;flex-wrap:wrap;margin-top:24px}
-.socials h4{margin:0 0 10px;font-size:14px;font-weight:600}
-.links{display:flex;gap:8px 20px;flex-wrap:wrap}
-.links a{font-size:14px;color:var(--mute);text-decoration:none}
-.links a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 
-.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute)}
-.legal a{text-decoration:none}
-.legal a:hover{color:var(--ink)}
-.disclaimer{margin-top:18px;font-size:12.5px;line-height:1.6;color:var(--mute)}
-.disclaimer p{margin:0 0 8px;max-width:75ch}
 
 @media (max-width:760px){
   .bar .wrap{gap:16px}

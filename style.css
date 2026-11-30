@@ -154,6 +154,9 @@ footer{border-top:1px solid var(--line);padding:56px 0 28px}
 .yt{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none}
 .yt svg{width:18px;height:18px}
 .pfp{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.views{margin-top:36px;margin-bottom:0}
+.views b{display:block;font-size:clamp(44px,9vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
+.views span{display:block;margin-top:8px;color:var(--mute)}
 .vids{display:flex;gap:14px;margin-top:24px}
 .vid{width:280px;text-decoration:none;flex:none}
 .vid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#f3f3f5;transition:transform .5s var(--ease)}
